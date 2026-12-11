@@ -35,6 +35,19 @@
 - 偏好本地优先、少依赖的方案
 - 喜欢把重复操作整理成可复用的配置或脚本
 
+## Stats
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/009Mini/Stash?style=flat-square&label=Stash" alt="Stash stars">
+  <img src="https://img.shields.io/github/stars/009Mini/clipferry?style=flat-square&label=clipferry" alt="clipferry stars">
+  <img src="https://img.shields.io/github/stars/009Mini/Linkey?style=flat-square&label=Linkey" alt="Linkey stars">
+  <img src="https://img.shields.io/github/stars/009Mini/Rime-Moran-Updater?style=flat-square&label=Rime" alt="Rime stars">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=009Mini&label=Profile%20views&color=6f42c1&style=flat-square" alt="Profile views">
+</p>
+
 ## Contact
 
 - GitHub：[@009Mini](https://github.com/009Mini)
