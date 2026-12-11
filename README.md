@@ -2,7 +2,7 @@
 
 <h1>Redarmy / 009Mini</h1>
 
-<p>iOS 网络工具与 Stash 深度玩家。<br>最近在折腾：Stash 规则分流、脚本、模块，以及跨设备剪贴板和本地优先的工作流。</p>
+<p>iOS 网络工具与 Stash 深度玩家。<br>最近在折腾：Stash 规则分流、脚本、覆写，以及跨设备剪贴板和本地优先的工作流。</p>
 
 ![Focus](https://img.shields.io/badge/Focus-Stash-6f42c1?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-iOS-000000?style=flat-square&logo=apple)
@@ -12,7 +12,7 @@
 
 ## Now
 
-- 主线：研究 Stash 的规则分流、脚本、模块与配置维护
+- 主线：研究 Stash 的规则分流、脚本、覆写与配置维护
 - 实验：跨设备剪贴板、本地优先的小工具
 - 记录：把可复用的配置、脚本和踩坑整理成仓库
 
